@@ -121,6 +121,7 @@ x86_64-w64-mingw32-g++ -std=c++17 -O2 -municode -mwindows -static ccna_companion
 │   ├── app.manifest        # Visual styles + DPI awareness
 │   ├── app.ico             # الأيقونة
 │   └── *.png               # صور الواجهة
+├── LICENSE
 └── README.md
 ```
 
@@ -138,6 +139,12 @@ x86_64-w64-mingw32-g++ -std=c++17 -O2 -municode -mwindows -static ccna_companion
 - مواضيع خطة المذاكرة مبنية على **CCNA 200-301 v1.1**. راجع [موقع Cisco](https://learningnetwork.cisco.com/s/ccna-exam-topics) لأي تحديث على المنهج.
 - بعض الميزات المتقدمة، مثل DAI وأوامر الـ AP في الـ CLI، دعمها محدود في Packet Tracer، وهذا مذكور جنب كل أمر منها.
 - البرنامج أداة مساعدة للتعلّم وما يغني عن المصادر الرسمية.
+
+---
+
+## الرخصة | License
+
+المشروع مرخّص تحت [MIT License](LICENSE).
 
 ---
 
