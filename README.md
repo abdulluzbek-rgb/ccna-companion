@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/home.png" alt="CCNA Companion" width="800"/>
+<img src="resources/home.png" alt="CCNA Companion" width="800"/>
 
 # CCNA Companion
 
@@ -71,7 +71,7 @@ CCNA Companion is a single-file **C++17 / Win32** desktop application that bundl
 
 | Config Builder | CCNA Quiz | Glossary EN-AR |
 |---|---|---|
-| ![](screenshots/config_builder.png) | ![](screenshots/quiz.png) | ![](screenshots/glossary.png) |
+| ![](resources/config_builder.png) | ![](resources/quiz.png) | ![](resources/glossary.png) |
 
 ---
 
@@ -119,8 +119,8 @@ x86_64-w64-mingw32-g++ -std=c++17 -O2 -municode -mwindows -static ccna_companion
 ├── resources/
 │   ├── app.rc              # ملف الموارد (الأيقونة + معلومات الإصدار)
 │   ├── app.manifest        # Visual styles + DPI awareness
-│   └── app.ico             # الأيقونة
-├── screenshots/            # صور الواجهة
+│   ├── app.ico             # الأيقونة
+│   └── *.png               # صور الواجهة
 └── README.md
 ```
 
